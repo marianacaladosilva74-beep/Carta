@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #bb93a7; /* Cor de fundo suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 20px; /* Reduzido o padding geral */
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* --- ESTILOS DO INÍCIO (Envelope) --- */
+#inicio {
+    display: block; /* Inicia visível */
+}
+
+.envelope {
+    width: 90%; /* Agora ocupa 90% da largura do contêiner */
+    max-width: 380px; /* Limite máximo um pouco maior */
+    display: block;
+    margin: 0 auto;
+}
+
+.botao {
+    margin-top: 2px;
+    padding: 12px 25px;
+    background: #d81b60; /* Botão em cor de destaque */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+}
+
+/* --- ESTILOS DA CARTA --- */
+#carta {
+    display: none; /* Inicia escondida, só aparece após o clique */
+    text-align: left;
+    color: #4a148c; /* Cor roxa para o texto principal */
+}
+
+h1 {
+    color: #d81b60; /* Cor rosa para o título */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.signature {
+    margin-top: 30px;
+    font-style: italic;
+    font-weight: bold;
+    color: #880e4f;
+    text-align: right;
+}
+
+.music-controls {
+    text-align: center;
+    margin: 20px 0 10px 0; /* Margem inferior ligeiramente menor */
+}
+
+#btn-musica {
+    padding: 10px 20px;
+    background: #d81b60; /* Fundo Rosa Forte (mesma cor do título) */
+    color: white;
+    border: 2px solid #880e4f; /* Borda sutil em Roxo/Rosa escuro */
+    border-radius: 25px; /* Bordas arredondadas para um visual mais suave */
+    font-size: 16px;
+    font-weight: 600; /* Mais grossa */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+#btn-musica:hover {
+    background: #c2185b; /* Rosa um pouco mais escuro no hover */
+    transform: scale(1.03); /* Efeito sutil de 'aumentar' */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2); /* Sombra mais marcada */
+}

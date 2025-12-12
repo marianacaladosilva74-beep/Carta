@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Te amo</title>
+</head>
+<body>
+    <div class="container">
+        <div id="inicio">
+            <img class="envelope" src="envelope.png" alt="Envelope Fechado">
+            <button class="botao" onclick="abrirCarta()">Clique para abrir!</button>
+        </div>
+
+
+        <div id="carta">
+            <h1>Para Laís Garcia</h1>
+            <p>
+            Minha amor, mesmo com a distância, eu queria te dar algo especial que tivesse um toque meu pra você!
+            </p>
+            <div class="music-controls">
+                <button id="btn-musica" onclick="toggleMusica()">▶️ Tocar Nossa Música</button>
+            </div>
+            
+            <p class="signature">
+            Com todo meu amor, Mariana Calado.
+            </p>
+        </div>
+    </div>
+    
+    <audio id="musica-surpresa" src="audio.mp3" preload="auto" loop></audio>
+
+    <script>
+       
+       function abrirCarta() {
+            document.getElementById('inicio').style.display = 'none';
+            document.getElementById('carta').style.display = 'block';
+
+            const musica = document.getElementById('musica-surpresa');
+            
+            musica.play().catch(error => {
+                console.log("Reprodução automática falhou. O usuário pode usar o botão manual.", error);
+            });
+        }
+
+        function toggleMusica() {
+            const musica = document.getElementById('musica-surpresa');
+            const btn = document.getElementById('btn-musica');
+            
+            if (musica.paused) {
+                musica.play();
+                btn.textContent = '⏸️ Pausar Música';
+            } else {
+                musica.pause();
+                btn.textContent = '▶️ Tocar Nossa Música';
+            }
+        }
+    </script>
+</body>
+</html>
